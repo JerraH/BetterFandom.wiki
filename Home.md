@@ -1,3 +1,3 @@
-![Screenshot of BetterFandom](/Users/jerrahaynes/Documents/senior/better-fandom/client/assets)
+![Screenshot of BetterFandom](http://github.com/JerraH/BetterFandom/client/assets)
 
 Welcome to the BetterFandom wiki!
